@@ -9,7 +9,7 @@ the technical note *Patchbay: a block model for the sonification of ADS-B aircra
 
 ## Try it
 
-Open https://arquicanedo.github.io/patchbay/, or open `editor/pitchaxis-patchbay.html` from a clone in a browser. It
+Open https://labs.sector.mx/patchbay/, or open `editor/pitchaxis-patchbay.html` from a clone in a browser. It
 is one file and needs no server. It replays two 30-minute
 captures from a receiver in central New Jersey, recorded on 9 September 2026.
 
